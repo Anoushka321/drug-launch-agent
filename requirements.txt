@@ -1,0 +1,10 @@
+langchain
+langchain-anthropic
+anthropic
+requests
+feedparser
+streamlit
+pandas
+python-dotenv
+schedule
+fpdf2
